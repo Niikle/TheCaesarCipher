@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TheCaesarCipher.vcxproj" Id="72be71d8-fa08-456b-bdf9-4c86d85a6a15" />
+</Solution>

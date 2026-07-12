@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Egorn\\source\\repos\\TheCaesarCipher\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72BE71D8-FA08-456B-BDF9-4C86D85A6A15}|TheCaesarCipher.vcxproj|C:\\Users\\Egorn\\source\\repos\\TheCaesarCipher\\TheCaesarCipher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{72BE71D8-FA08-456B-BDF9-4C86D85A6A15}|TheCaesarCipher.vcxproj|solutionrelative:TheCaesarCipher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TheCaesarCipher.cpp",
+              "DocumentMoniker": "C:\\Users\\Egorn\\source\\repos\\TheCaesarCipher\\TheCaesarCipher.cpp",
+              "RelativeDocumentMoniker": "TheCaesarCipher.cpp",
+              "ToolTip": "C:\\Users\\Egorn\\source\\repos\\TheCaesarCipher\\TheCaesarCipher.cpp",
+              "RelativeToolTip": "TheCaesarCipher.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-11T23:39:10.539Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
